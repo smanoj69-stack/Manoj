@@ -1,25 +1,22 @@
-CodeAlpha_CreditScoringModel
-Overview
-
+                                  CODEALPHA_CREDITSCORINGMODEL
+OVERVIEW:
 This project predicts whether a customer is creditworthy using Machine Learning. A Random Forest Classifier is trained on customer financial data to classify customers as Creditworthy or Not Creditworthy.
-Features
 
+FEATURES:
     Data preprocessing
     Feature engineering
     Random Forest Classification
     Model evaluation using Accuracy, Precision, Recall, F1-Score, and ROC-AUC
     New customer creditworthiness prediction
 
-Technologies Used
-
+TECHNOLOGIES USED:
     Python
     Pandas
     NumPy
     Scikit-Learn
     Google Colab
 
-Dataset Features
-
+DATASET FEATURES:
     Age
     Income
     Employment Type
@@ -31,21 +28,18 @@ Dataset Features
     Overdue Payments
     Other financial attributes
 
-Machine Learning Model
-
+MACHINE LEARNING MODEL:
     Random Forest Classifier
 
-Evaluation Metrics
-
+EVALUATION METRICS:
     Accuracy
     Precision
     Recall
     F1-Score
     ROC-AUC
 
-Project Structure
-
+PROJECT STRUCTURE:
 CodeAlpha_CreditScoringModel/ │ ├── Credit_Scoring_Model.ipynb ├── credit_data.csv ├── README.md └── requirements.txt
-Conclusion
 
+CONCLUSION:
 This project demonstrates the use of Machine Learning for credit risk assessment and customer creditworthiness prediction.
